@@ -1,4 +1,4 @@
-# Code Repository for AIA
+# Acoustic Interference (ICML'26)
 
 ## Brief Intro
 
